@@ -5,6 +5,8 @@ minimale hard- & software + stappenplan dat aantoont dat 2 motoren onafhankelijk
 ### Hardware
 * ESP32
 * DRV8833 Dual H-Bridge Motor Driver (Texas Instruments), rode module met TB6612-pinout
+  * datasheet: [drv8833.pdf](../../../datasheets/drv8833.pdf)
+  * pinout van de module: [DRV8833_module_pinout.md](../../../datasheets/DRV8833_module_pinout.md)
 * 2 x N20 motor 6V
 * batterij 7,4V op de H-brug (motoren max 6V: in de software is 100% = 81% duty = 6V)
 
