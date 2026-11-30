@@ -24,7 +24,9 @@ minimale hard- en software die aantoont dat minimaal 6 sensoren onafhankelijk va
 Alle 6 pinnen zitten op ADC1, zodat ze ook werken terwijl Bluetooth/WiFi actief is.
 
 ### Schema
-nog toe te voegen
+Zie [elektrisch_schema.pdf](../../../technische%20tekeningen/elektronisch/elektrisch_schema.pdf):
+* pagina 4: ESP32 GPIO 36, 39, 34, 35, 32, 33 naar D2 tot D7; 3,3 V (VCC) en GND (GNDesp)
+* pagina 6: sensormodule -6U1, VCC en IR samen op 3,3 V, D1 en D8 niet aangesloten
 
 ### Code
 ESP32_sensoren_kalibratie.ino
