@@ -21,6 +21,9 @@
 | [interrupt](../../code/proof%20of%20concepts/interrupt/readme.md) | 4 |
 
 ## EasyEDA-schema
+![schema linefollower plan B](schema_linefollower_planB.svg)
+
+[schema_linefollower_planB.svg](schema_linefollower_planB.svg): export uit EasyEDA.
 [easyeda_linefollower_planB.json](easyeda_linefollower_planB.json): hetzelfde schema in EasyEDA (Standard), met dezelfde namen als in het EPLAN-schema.
 Openen: EasyEDA Standard -> File -> Open -> EasyEDA Source (of File -> File Source en de inhoud plakken).
 
