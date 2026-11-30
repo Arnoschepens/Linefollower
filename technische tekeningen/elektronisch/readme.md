@@ -20,5 +20,22 @@
 | [sensor](../../code/proof%20of%20concepts/sensor/readme.md) | 4 en 6 |
 | [interrupt](../../code/proof%20of%20concepts/interrupt/readme.md) | 4 |
 
-## Overige bestanden
-* easyeda_linefollower_planB.json: EasyEDA-project
+## EasyEDA-schema
+[easyeda_linefollower_planB.json](easyeda_linefollower_planB.json): hetzelfde schema in EasyEDA (Standard), met dezelfde namen als in het EPLAN-schema.
+Openen: EasyEDA Standard -> File -> Open -> EasyEDA Source (of File -> File Source en de inhoud plakken).
+
+| onderdeel | EasyEDA | EPLAN |
+|-----------|---------|-------|
+| batterij 7,4 V | B1 | pagina 2 |
+| converter 7,4 V naar 5 V | U1 | -3U1 |
+| schakelaar toevoer | S1 | -4S1 |
+| ESP32 | U2 | -4U1 |
+| drukknop START | S2 | -4S2 |
+| weerstand 220 Ω | R1 | -R1 |
+| LED controlelamp | P1 | -4P1 |
+| DRV8833-module | U3 | -5U1 |
+| motor A (rechts) | M1 | -7M1 |
+| motor B (links) | M2 | -7M2 |
+| IR-sensormodule | U4 | -6U1 |
+
+Netten: VBAT, GND, C5V, VIN, 3V3, START, LED, LED_A, AIN1, AIN2, BIN1, BIN2, D2 tot D7, AO1, AO2, BO1, BO2.
