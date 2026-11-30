@@ -24,9 +24,9 @@ minimale hard- en software die aantoont dat minimaal 6 sensoren onafhankelijk va
 Alle 6 pinnen zitten op ADC1, zodat ze ook werken terwijl Bluetooth/WiFi actief is.
 
 ### Schema
-![schema](../../../technische%20tekeningen/elektronisch/schema_linefollower_planB.svg)
+![schema poc sensor](schema_poc_sensor.svg)
 
-EasyEDA-schema (svg): blokken Microcontroller en Sensormodule (U2, U4).
+EasyEDA-schema van deze proof of concept: [schema_poc_sensor.svg](schema_poc_sensor.svg) (bron: [schema_poc_sensor.json](schema_poc_sensor.json), te openen in EasyEDA Standard). Volledig schema: [schema_linefollower_planB.svg](../../../technische%20tekeningen/elektronisch/schema_linefollower_planB.svg).
 
 Zie [elektrisch_schema.pdf](../../../technische%20tekeningen/elektronisch/elektrisch_schema.pdf):
 * pagina 4: ESP32 GPIO 36, 39, 34, 35, 32, 33 naar D2 tot D7; 3,3 V (VCC) en GND (GNDesp)
