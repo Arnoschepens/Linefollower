@@ -34,9 +34,9 @@ Elke motor krijgt 2 PWM-signalen (20 kHz): PWM op IN1 = vooruit, PWM op IN2 = ac
 De module heeft geen PWMA/PWMB- en geen VCC-pin (NC): de snelheid wordt geregeld met PWM op de IN-pinnen en de DRV8833 maakt zijn logicaspanning zelf uit VM.
 
 ### Schema
-![schema](../../../technische%20tekeningen/elektronisch/schema_linefollower_planB.svg)
+![schema poc H-brug](schema_poc_hbridge.svg)
 
-EasyEDA-schema (svg): blokken Microcontroller, H-brug en Motoren (U2, U3, M1, M2).
+EasyEDA-schema van deze proof of concept: [schema_poc_hbridge.svg](schema_poc_hbridge.svg) (bron: [schema_poc_hbridge.json](schema_poc_hbridge.json), te openen in EasyEDA Standard). Volledig schema: [schema_linefollower_planB.svg](../../../technische%20tekeningen/elektronisch/schema_linefollower_planB.svg).
 
 Zie [elektrisch_schema.pdf](../../../technische%20tekeningen/elektronisch/elektrisch_schema.pdf):
 * pagina 2: batterij 7,4 V naar VM en GND van de H-brug
