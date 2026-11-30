@@ -4,22 +4,32 @@ minimale hard- & software + stappenplan dat aantoont dat 2 motoren onafhankelijk
 
 ### Hardware
 * ESP32
-* DRV8833 motordriver (H-brug)
+* DRV8833 Dual H-Bridge Motor Driver (Texas Instruments), rode module met TB6612-pinout
 * 2 x N20 motor 6V
 * batterij 7,4V op de H-brug (motoren max 6V: in de software is 100% = 81% duty = 6V)
 
 ### Aansluitingen
 | ESP32 / voeding | DRV8833 | motor |
-|-----------------|-----------|-------|
+|-----------------|---------|-------|
 | GPIO 17 | AIN1 | rechts (uitgang A) |
 | GPIO 18 | AIN2 | rechts (uitgang A) |
 | GPIO 22 | BIN1 | links (uitgang B) |
 | GPIO 21 | BIN2 | links (uitgang B) |
+| 3,3 V van de ESP32 | STBY (= nSLEEP van de DRV8833) | - |
 | GND van de ESP32 | GND | - |
 | batterij 7,4 V | VM | - |
 | 0 V batterij | GND | - |
 
 Elke motor krijgt 2 PWM-signalen (20 kHz): PWM op IN1 = vooruit, PWM op IN2 = achteruit.
+
+| xIN1 | xIN2 | werking |
+|------|------|---------|
+| 0 | 0 | vrijloop |
+| PWM | 0 | vooruit |
+| 0 | PWM | achteruit |
+| 1 | 1 | remmen |
+
+De module heeft geen PWMA/PWMB- en geen VCC-pin (NC): de snelheid wordt geregeld met PWM op de IN-pinnen en de DRV8833 maakt zijn logicaspanning zelf uit VM.
 
 ### Schema
 nog toe te voegen
@@ -40,3 +50,5 @@ H-brug_aansturing/H-brug_aansturing.ino (met SerialCommand.h en SerialCommand.cp
 ### Aandachtspunten
 * 100% sturing = 6V op de motor (bij 7,4V batterij).
 * Uitgang A van de driver zit aan het rechterwiel, uitgang B aan het linkerwiel.
+* STBY moet hoog zijn (3,3 V): los of laag = de DRV8833 slaapt en de motoren draaien niet.
+* VM max. 10,8 V (chip); 7,4 V (8,4 V vol geladen) valt daarbinnen. GND van batterij en ESP32 zijn verbonden.

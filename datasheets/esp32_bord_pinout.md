@@ -14,7 +14,7 @@ Datasheet van de chip: [esp32_datasheet_en.pdf](esp32_datasheet_en.pdf) (Espress
 |-----|----------|---------|
 | VIN | ingang | 5 V van de converter |
 | GND | - | massa |
-| 3,3V | uitgang | voeding sensormodule (VCC en IR) |
+| 3,3V | uitgang | voeding sensormodule (VCC en IR) en STBY van de DRV8833 |
 | GPIO 17 | uitgang (PWM) | DRV8833 AIN1 |
 | GPIO 18 | uitgang (PWM) | DRV8833 AIN2 |
 | GPIO 22 | uitgang (PWM) | DRV8833 BIN1 |

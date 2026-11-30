@@ -11,7 +11,7 @@ microcontroller: ESP32
 
 motors: 
 
-h-bridge:
+h-bridge: DRV8833 Dual H-Bridge Motor Driver (Texas Instruments)
 
 sensors:
 
