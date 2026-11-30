@@ -32,7 +32,11 @@ Elke motor krijgt 2 PWM-signalen (20 kHz): PWM op IN1 = vooruit, PWM op IN2 = ac
 De module heeft geen PWMA/PWMB- en geen VCC-pin (NC): de snelheid wordt geregeld met PWM op de IN-pinnen en de DRV8833 maakt zijn logicaspanning zelf uit VM.
 
 ### Schema
-nog toe te voegen
+Zie [elektrisch_schema.pdf](../../../technische%20tekeningen/elektronisch/elektrisch_schema.pdf):
+* pagina 2: batterij 7,4 V naar VM en GND van de H-brug
+* pagina 4: ESP32 GPIO 17, 18, 22, 21 naar AIN1, AIN2, BIN1, BIN2; 3,3 V (VCC) en GND (GNDesp)
+* pagina 5: H-brug -5U1 (DRV8833), STBY op 3,3 V
+* pagina 7: motor M1 (rechterwiel) op AOUT1/AOUT2 = uitgang A, motor M2 (linkerwiel) op BOUT1/BOUT2 = uitgang B
 
 ### Code
 H-brug_aansturing/H-brug_aansturing.ino (met SerialCommand.h en SerialCommand.cpp in dezelfde map)
