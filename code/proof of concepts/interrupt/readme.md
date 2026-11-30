@@ -7,7 +7,9 @@ minimale hard- en software die de correcte werking van een start/stop drukknop a
 * LED (P1 in het elektrisch schema) met voorschakelweerstand van 220 Ω (R1) op GPIO 27 naar GND
 
 ### Schema
-nog toe te voegen
+Zie [elektrisch_schema.pdf](../../../technische%20tekeningen/elektronisch/elektrisch_schema.pdf), pagina 4:
+* drukknop -4S2 (START) tussen GPIO 23 en C0V (GND)
+* LED -4P1 (controlelamp) met weerstand -R1 220 Ω tussen GPIO 27 en C0V (GND)
 
 ### Code
 start_stop_interrupt/start_stop_interrupt.ino
