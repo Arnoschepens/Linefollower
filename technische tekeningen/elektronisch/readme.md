@@ -13,6 +13,13 @@
 | 6 | IR-sensormodule -6U1: D2 tot D7 aangesloten, VCC en IR op 3,3 V |
 | 7 | motoren: M1 op uitgang A (rechterwiel), M2 op uitgang B (linkerwiel) |
 
+## Deelschema's (EasyEDA) per proof of concept
+| proof of concept | svg | json |
+|---|---|---|
+| H-brug | [schema_poc_hbridge.svg](../../code/proof%20of%20concepts/hbridge/schema_poc_hbridge.svg) | [json](../../code/proof%20of%20concepts/hbridge/schema_poc_hbridge.json) |
+| sensor | [schema_poc_sensor.svg](../../code/proof%20of%20concepts/sensor/schema_poc_sensor.svg) | [json](../../code/proof%20of%20concepts/sensor/schema_poc_sensor.json) |
+| interrupt | [schema_poc_interrupt.svg](../../code/proof%20of%20concepts/interrupt/schema_poc_interrupt.svg) | [json](../../code/proof%20of%20concepts/interrupt/schema_poc_interrupt.json) |
+
 ## Schema per proof of concept
 | proof of concept | pagina's |
 |------------------|----------|
